@@ -1,10 +1,11 @@
 # Roadmap 
 ## V1.1.0
 
-* [ ] Réorganiser les éléments de Ui Bibz :
+* [x] Réorganiser les éléments de Ui Bibz :
   * core
   * utils
   * ...
+* [x] Ajout du composant ```navbar```
 * [ ] Documentation complète claire et précise
 
 ## V1.2.0
