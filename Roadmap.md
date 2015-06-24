@@ -10,7 +10,6 @@
   * les colonnes de tableaux
   * les actions de tableaux (revoir la doc)
   * button group
-  * 
 * [ ] Documentation complète claire et précise
 
 ## V1.2.0
