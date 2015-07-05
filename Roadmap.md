@@ -6,7 +6,7 @@
   * utils
   * ...
 * [x] Ajout du composant ```navbar```
-* [ ] Uniformiser certains éléments sous les traits du ```composent```
+* [x] Uniformiser certains éléments sous les traits du ```composent```
   * les colonnes de tableaux
   * les actions de tableaux (revoir la doc)
   * button group
