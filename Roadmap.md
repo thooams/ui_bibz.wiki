@@ -15,7 +15,7 @@
 ## V1.1.1
 
 * [X] Fixe la documentation
-* [ ] Utilise dropdown à la place de table Action dans les tables
+* [ ] Utilise dropdown à la place de table Action dans le composant table
 * [ ] Fixe le composant formulaire de la navbar
 
 ## V1.2.0
