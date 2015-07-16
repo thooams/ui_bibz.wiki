@@ -10,7 +10,13 @@
   * les colonnes de tableaux
   * les actions de tableaux (revoir la doc)
   * button group
-* [ ] Documentation complète claire et précise
+* [X] Documentation complète claire et précise
+
+## V1.1.1
+
+* [X] Fixe la documentation
+* [ ] Utilise dropdown à la place de table Action dans les tables
+* [ ] Fixe le composant formulaire de la navbar
 
 ## V1.2.0
 
