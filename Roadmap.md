@@ -15,17 +15,24 @@
 ## V1.1.1
 
 * [X] Fixe la documentation
-* [ ] Utilise dropdown à la place de table Action dans le composant table
-* [ ] Fixe le composant formulaire de la navbar
+* [X] Utilise dropdown à la place de table Action dans le composant table
+* [X] Fixe le composant formulaire de la navbar
 
 ## V1.2.0
 
-* [ ] Ajout du composant ```modal```
-* [ ] Ajout des boutons options dans le composant ```panel```
+* [X] Ajout du composant ```modal```
+* [X] Ajout des boutons options dans le composant ```panel```
 
 ## V1.3.0 
 
-* [ ] Ajout de nouveaux composants
+* [X] Ajout de nouveaux composants
+
+## V2.0.0.beta
+
+* [X] Update to Bootstrap 4 Alpha
+* [X] Add new components link inputs (surround_field, date_picker, multicolumn_field...)
+* [X] Add Simple form input
+* [ ] A true documentation like Boostrap documentation
 
 ## Backlog
 
