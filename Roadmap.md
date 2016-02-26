@@ -33,7 +33,3 @@
 * [X] Add new components link inputs (surround_field, date_picker, multicolumn_field...)
 * [X] Add Simple form input
 * [ ] A true documentation like Boostrap documentation
-
-## Backlog
-
-* [ ] Mise à jour avec Bootstrap 4
