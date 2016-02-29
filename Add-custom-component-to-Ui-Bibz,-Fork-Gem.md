@@ -30,6 +30,10 @@ Some methods are useful to add classes, options or data to html component:
 * compontent_html_data et add_html_data
 * component_html_options (Hash)
 
+If you want add default options to your component, you can overwrite this method:
+
+* component_options (Hash)
+
 To add some classes, you can overwrite private methods of the component such as:
 
 * state (String)
