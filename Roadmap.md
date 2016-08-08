@@ -1,35 +1,31 @@
 # Roadmap 
 ## V1.1.0
 
-* [x] Réorganiser les éléments de Ui Bibz :
+* [x] Reorganize Ui Bibz components :
   * core
   * utils
   * ...
-* [x] Ajout du composant ```navbar```
-* [x] Uniformiser certains éléments sous les traits du ```composent```
-  * les colonnes de tableaux
-  * les actions de tableaux (revoir la doc)
-  * button group
-* [X] Documentation complète claire et précise
+* [x] Add `navbar` component
+* [X] New Documentation
 
 ## V1.1.1
 
-* [X] Fixe la documentation
-* [X] Utilise dropdown à la place de table Action dans le composant table
-* [X] Fixe le composant formulaire de la navbar
+* [X] Fix doc
+* [X] Use dropdown instead of table Action in table component
+* [X] Fix form in `navbar` component
 
 ## V1.2.0
 
-* [X] Ajout du composant ```modal```
-* [X] Ajout des boutons options dans le composant ```panel```
+* [X] Add ```modal``` component
+* [X] Add options buttons to `panel` component
 
 ## V1.3.0 
 
-* [X] Ajout de nouveaux composants
+* [X] Add new components
 
 ## V2.0.0.beta
 
 * [X] Update to Bootstrap 4 Alpha
 * [X] Add new components link inputs (surround_field, date_picker, multicolumn_field...)
 * [X] Add Simple form input
-* [ ] A true documentation like Boostrap documentation
+* [X] A true documentation like Boostrap documentation
