@@ -64,6 +64,7 @@ lib
     |_ component_name.rb
 
 # or
+
 lib
 |_ ui_bibz
   |_ ux
