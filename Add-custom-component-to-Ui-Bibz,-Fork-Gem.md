@@ -55,7 +55,26 @@ If the component needs javascript library or external stylesheets, the libraries
 
 You can create your css or javascript in folders `app/assets/javascripts` or `vendor/assets/stylesheets`.
 
+
+## Component tree:
+```
+lib
+|_ ui_bibz
+  |_ ux
+    |_ component_name.rb
+
+# or
+lib
+|_ ui_bibz
+  |_ ux
+    |_ component_folders
+      |_ component_name.rb
+      |_ components
+        |_ sub_component_1.rb
+        |_ sub_component_2.rb
+```
+Folder names must be named in plural.
+
 ## Component in a future
 
 If the created component has a high demand, it may be one of the component **Core** of the gem in a future.
-
